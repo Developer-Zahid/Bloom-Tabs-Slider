@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom Tabs Slider</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <!-- https://wearebloom.io/ -->
+</head>
+<body>
+    <div class="container">
+        <div class="tab">
+            <div class="tab__aside">
+                <div class="tab__aside__slider swiper" data-swiper="preview">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div data-card="preview" class="tab__preview-card" style="--_rotateZ: 4deg">
+                                <img src="./assets/images/preview-1.jpg" alt="" />
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div data-card="preview" class="tab__preview-card" style="--_rotateZ: -4deg">
+                                <img src="./assets/images/preview-2.jpg" alt="" />
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div data-card="preview" class="tab__preview-card" style="--_rotateZ: 0deg">
+                                <img src="./assets/images/preview-3.jpg" alt="" />
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div data-card="preview" class="tab__preview-card" style="--_rotateZ: -11deg">
+                                <img src="./assets/images/preview-4.jpg" alt="" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab__header">
+                <div data-swiper-pagination="preview"></div>
+            </div>
+            <div class="tab__body"></div>
+            
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="./assets/js/script.js" defer></script>
+</body>
+</html>

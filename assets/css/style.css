@@ -1,0 +1,107 @@
+:root {
+  --tab-bg: #F8F8F6;
+  --preview-card-bg: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  align-items: center;
+  min-height: 100dvh;
+  padding-block: 2rem;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  width: 100%;
+  max-width: 1336px;
+  margin-inline: auto;
+  padding-inline: 2rem;
+}
+
+.tab {
+  display: grid;
+  background-color: var(--tab-bg);
+  padding: 40px;
+  border-radius: 32px;
+  overflow: hidden;
+}
+@media screen and (min-width: 1100px) {
+  .tab {
+    grid-template-columns: 8fr 4fr;
+  }
+}
+.tab__preview-card {
+  --_rotateZ: 0deg;
+  background-color: var(--preview-card-bg);
+  border-radius: 6px;
+  box-shadow: 3px 3px 5.88px rgba(0, 0, 0, 0.15);
+  padding: 14px 14px 54px;
+  transform: rotate(var(--_rotateZ));
+  transform: translateX(0%) rotate(var(--_rotateZ));
+  transform-style: preserve-3d;
+  position: relative;
+}
+.tab__aside {
+  min-width: 0;
+  padding: 16px 24px;
+}
+@media screen and (min-width: 1100px) {
+  .tab__aside {
+    grid-column: 2/3;
+  }
+}
+.tab__aside__slider {
+  --_duration: 700ms;
+  --_animation-timing-function: cubic-bezier(0.165, 0.84, 0.44, 1);
+  overflow: visible;
+}
+.tab__aside__slider .swiper-slide {
+  overflow: visible;
+}
+
+.move-to-back {
+  animation: moveToBack var(--_duration) var(--_animation-timing-function) forwards;
+}
+
+.move-to-front {
+  animation: moveToFront var(--_duration) var(--_animation-timing-function) forwards;
+}
+
+@keyframes moveToBack {
+  0% {
+    transform: translateX(0%) rotate(var(--_rotateZ));
+    z-index: 20;
+  }
+  50% {
+    transform: translateX(10%) rotate(var(--_rotateZ));
+    z-index: 10;
+  }
+  100% {
+    transform: translateX(0%) rotate(var(--_rotateZ));
+    z-index: 1;
+  }
+}
+@keyframes moveToFront {
+  0% {
+    transform: translateX(0%) rotate(var(--_rotateZ));
+    z-index: 1;
+  }
+  50% {
+    transform: translateX(-110%) rotate(var(--_rotateZ));
+    z-index: 10;
+  }
+  100% {
+    transform: translateX(0%) rotate(var(--_rotateZ));
+    z-index: 20;
+  }
+}/*# sourceMappingURL=style.css.map */
